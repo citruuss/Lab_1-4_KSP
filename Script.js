@@ -3,6 +3,20 @@ document.addEventListener("DOMContentLoaded", () => {
 
     let cart = [];
 
+    // Функция сохранения корзины в LocalStorage
+    const saveCartToLocalStorage = () => {
+        localStorage.setItem("cart", JSON.stringify(cart));
+    };
+
+    // Функция загрузки корзины из LocalStorage
+    const loadCartFromLocalStorage = () => {
+        const savedCart = localStorage.getItem("cart");
+        if (savedCart) {
+            cart = JSON.parse(savedCart);
+            renderCart(); // отрисовываем загруженную корзину
+        }
+    };
+
     // Фильтрация товаров
     const filterProducts = (category) => {
         const products = document.querySelectorAll('.link');
@@ -47,6 +61,7 @@ document.addEventListener("DOMContentLoaded", () => {
         }
 
         renderCart();
+        saveCartToLocalStorage();
         alert(`Товар "${product.name}" добавлен в корзину!`);
     };
 
@@ -80,6 +95,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 const index = e.target.dataset.index;
                 cart.splice(index, 1);
                 renderCart();
+                saveCartToLocalStorage();
             });
         });
     };
@@ -101,6 +117,7 @@ document.addEventListener("DOMContentLoaded", () => {
             if (cart.length > 0 && confirm('Очистить корзину?')) {
                 cart = [];
                 renderCart();
+                saveCartToLocalStorage();
             }
         });
     }
@@ -119,6 +136,7 @@ document.addEventListener("DOMContentLoaded", () => {
             alert('Оплата прошла успешно!');
             cart = [];
             renderCart();
+            saveCartToLocalStorage(); 
         }
     };
 
@@ -126,6 +144,8 @@ document.addEventListener("DOMContentLoaded", () => {
     if (paybtn) {
         paybtn.addEventListener('click', handlePayment);
     }
+
+    loadCartFromLocalStorage();
 
     // Первый рендер
     renderCart();
