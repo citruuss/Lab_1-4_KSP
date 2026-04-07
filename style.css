@@ -1,0 +1,148 @@
+﻿body {
+    background-color: RGB(219, 204, 224);
+}
+.menu {
+    list-style: none;
+}
+/*Стили для каждой ссылки в меню*/
+.menu a {
+    color: RGB(7, 12, 171);
+    font-size: 18px;
+    text-decoration: none; /* убираем подчеркивание */
+    font-style: italic
+}
+.menu a:hover {
+    color: #a03c7c; 
+    text-decoration: underline;
+}
+.link a {
+    color: RGB(7, 12, 171);
+    font-size: 18px;
+    text-decoration: none; /* убираем подчеркивание */
+    font-style: italic
+}
+.link a:hover {
+    color: #a03c7c; 
+    text-decoration: underline;
+}
+h2 {
+    color: black;
+    font-size: 18px;
+    font-weight: 400;
+    background-color: RGB(210, 190, 230);
+}
+.description {
+    font-style: italic;
+    line-height: 16px;
+    font-size: 14px;
+    color: rgb(0 0 0);
+}
+.alldescription {
+    line-height: 24px;
+    font-size: 16px;
+    color: rgb(0 0 0);
+    font-weight: 400;
+    text-align: left;
+}
+.spis {
+    list-style: none; /* убираем стандартные маркеры */
+    padding-left: 0;
+}
+.spis li {
+    padding-left: 28px;
+    font-size: 16px;
+    background-image: url(images/pic.avif);
+    background-repeat: no-repeat
+}
+
+/* Карточки товаров */
+.link {
+    background: white;
+    border-radius: 12px;
+    padding: 15px;
+    margin: 15px;
+    width: 220px;
+}
+ /* Картинки */
+ .link img {
+    width: 100%;
+    border-radius: 10px;
+ }
+
+/* Цена */
+.price {
+    font-weight: bold;
+    color: #2e7d32;
+}
+
+/* Общие кнопки */
+button {
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* Кнопка "В корзину" */
+.addtocart {
+    background-color: #6a5acd;
+    color: white;
+}
+
+    .addtocart:hover {
+        background-color: #483d8b;
+    }
+
+/* Блок корзины */
+.cart-section {
+    margin-top: 30px;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    
+}
+
+/* Элементы корзины */
+#cartItems div {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Итог */
+.cart-total {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* Кнопка оплаты */
+#checkoutBtn {
+    background-color: #27ae60;
+    color: white;
+    margin-top: 10px;
+}
+
+    #checkoutBtn:hover {
+        background-color: #1e8449;
+    }
+
+/* Кнопка очистки */
+#clearCartBtn {
+    background-color: #e74c3c;
+    color: white;
+    margin-top: 10px;
+}
+
+    #clearCartBtn:hover {
+        background-color: #c0392b;
+    }
+
+/* Фильтр */
+#category-filter {
+    padding: 8px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+
+

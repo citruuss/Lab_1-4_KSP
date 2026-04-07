@@ -1,0 +1,105 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8" />
+    <title>Вверх-Вниз Каталог</title>
+    <!--<style>
+        body {
+            background-color: Lavender;
+            line-height: 0.8;
+        }
+    </style>-->
+</head>
+<body>
+    <h3>Меню</h3>
+    <nav>
+        <ul class="menu">
+            <li><a href="index.html">Главная</a></li>
+            <br />
+            <li><a href="catalog.html">Каталог продукции</a></li>
+        </ul>
+    </nav>
+    <hr />
+    <h1>Каталог лифтового оборудования</h1>
+    <!--каталог фильтрации-->
+    <div>
+        <label for="category-filter">Фильтр по категории</label>
+        <select id="category-filter">
+            <option value="all">Все товары</option>
+            <option value="simple">Обычные</option>
+            <option value="premium">Премиум сегмент</option>
+            <option value="unusual">Необычные</option>
+        </select>
+    </div>
+    <!--первый контейнер-->
+    <div class="link" data-category="simple">
+        <img src="images/simple.avif" width="200" alt="Базовый лифт">
+        <h3>Базовый лифт</h3>
+        <a href="simple.html">Подробнее</a><br /><br />
+        <p class="price" data-price="300000">300 000 ₽</p>
+        <button class="addtocart"
+                data-id="simple"
+                data-category="simple"
+                data-name="Базовый лифт"
+                data-price="300000">
+            В корзину
+        </button>
+    </div>
+    <!--второй контейнер-->
+    <div class="link" data-category="premium">
+        <img src="images/advanced.jpg" width="200" alt="Улучшенный лифт">
+        <h3>Улучшенный лифт</h3>
+        <a href="advanced.html">Подробнее</a><br /><br />
+        <p class="price" data-price="500000">500 000 ₽</p>
+        <button class="addtocart" 
+                data-id="advanced"
+                data-category="premium"
+                data-name="Улучшенный лифт"
+                data-price="500000">В корзину</button>
+    </div>
+    <!--третий контейнер-->
+    <div class="link" data-category="premium">
+        <img src="images/lux.jpg" width="200" alt="Роскошный лифт">
+        <h3>Роскошный лифт</h3>
+        <a href="lux.html">Подробнее</a><br /><br />
+        <p class="price" data-price="650000">650 000 ₽</p>
+        <button class="addtocart"
+                data-id="lux"
+                data-name="Роскошный лифт"
+                data-category="premium"
+                data-price="650000">
+            В корзину
+        </button>
+    </div>
+    <!--четвертый контейнер-->
+    <div class="link" data-category="unusual">
+        <img src="images/nostalgic.webp" width="200" alt="Ностальгический лифт">
+        <h3>Ностальгический лифт</h3>
+        <a href="nostalgic.html">Подробнее</a><br /><br />
+        <p class="price" data-price="300000">300 000 ₽</p>
+        <button class="addtocart"
+                data-id="nostalgic"
+                data-category="unusual"
+                data-name="Ностальгический лифт"
+                data-price="300000">
+            В корзину
+        </button>
+    </div>
+    <!-- Блок корзины -->
+    <div class="cart-section">
+        <h2>Корзина</h2>
+        <div id="cartItems"></div>
+        <div class="cart-total">
+            <strong>Итого: <span id="cartTotal">0</span> ₽</strong>
+        </div>
+        <button id="checkoutBtn">Оплатить</button>
+        <button id="clearCartBtn">Очистить корзину</button>
+    </div>
+    <hr />
+    <footer>
+        <p>&copy; 2026 Вверх-Вниз. Все права защищены.</p>
+    </footer>
+    <script src="Script.js"></script>
+</body>
+</html>
